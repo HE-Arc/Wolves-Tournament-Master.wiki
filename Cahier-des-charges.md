@@ -27,9 +27,10 @@ Il existe plusieurs rôles :
 * Organisateur
 * Arbitre
 * Chef d'équipe
-* Membre d'équipe
-Ils sont fixes dans la première version.  
-(Objectif secondaire) Les rôles sont dynamiques mais doivent respecter les contraintes (voir [Contraintes (Objectifs secondaires)](#contraintes-secondaires))
+* Membre d'équipe  
+
+Ils sont fixes dans la première version, c'est-à-dire qu'un utilisateur aura le même rôle pour tous les tournois auxquels il participe.
+(Objectif secondaire) Les rôles sont dynamiques mais doivent respecter les contraintes (voir [Contraintes (Objectifs secondaires)](#contraintes-secondaires)).
 
 ## Organisateur
 * Crée un tournoi
