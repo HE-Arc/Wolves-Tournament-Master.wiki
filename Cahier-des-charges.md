@@ -28,8 +28,8 @@ Il existe plusieurs rôles :
 * Arbitre
 * Chef d'équipe
 * Membre d'équipe
-Il sont fixes dans la première version.  
-(Objectif secondaire) Les rôles sont dynamiques mais doivent respecter les contraintes (voir [Contraintes](#contraintes))
+Ils sont fixes dans la première version.  
+(Objectif secondaire) Les rôles sont dynamiques mais doivent respecter les contraintes (voir [Contraintes (Objectifs secondaires)](#contraintes-secondaires))
 
 ## Organisateur
 * Crée un tournoi
@@ -52,9 +52,12 @@ Il sont fixes dans la première version.
 * Peut quitter une équipe
 
 # Contraintes
-Un organisateur ne peut pas 
+Un organisateur ne peut pas faire partie d'une équipe
 
-# Contraintes (Objectifs secondaires) <a name="contraintes"></a>
+# Contraintes (Objectifs secondaires) <a name="contraintes-secondaires"></a>
 Un chef d'équipe peut appartenir à plusieurs équipes, mais pas dans un même tournoi
 Un membre d'équipe peut appartenir à plusieurs équipes, mais pas dans un même tournoi
 Un arbitre peut appartenir à plusieurs équipes, mais pas dans les tournois qu'il arbitre
+
+# Relation N:M
+Une équipe peut participer à plusieurs tournois et un tournoi contient plusieurs équipes
