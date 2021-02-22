@@ -2,17 +2,20 @@
 | Tâche | Priorité | Description |
 | ---- | ---- | ---- | 
 | DB | 1 | Créer la structure et initialiser la DB avec des données factices |
-| WebSerice | 1 | Créer le WebService |
-| WebSerice | 1 | Etablir une connexion avec la base de données |
-| WebService | 1 | Récupérer la liste des utilisateurs dans la base de données |
-| WebService | 1 | Récupérer la liste des interventions (dépannage & panne) |
-| WebService | 1 | Créer une intervention (dépannage & panne) |
-| WebService | 4 | Créer un utilisateur |
-| GUI | 1 | Interface création de tâche dépannage |
-| GUI | 1 | Interface création de tâche panne |
-| GUI | 1 | Visualisation des interventions |
-| GUI | 2 | Visualisation des détails d'une intervention |
-| GUI | 3 | Créer un calendrier avec vuejs / vuetify |
-| GUI | 3 | Visualisation des statistiques de machine |
-| GUI | 4 | Interface de gestion d'utilisateur |
-| GUI | 4 | Interface de gestion de tâche de dépannage |
+| GUI | 1 | Page de connexion au site |
+| GUI | 1 | Formulaire d'inscription |
+| GUI | 1 | Page de création d'un tournois (organisateur) |
+| GUI | 1 | Page de gestion des arbitres pour l'ajout et la suppression (organisateur) |
+| GUI | 1 | Page de visualisation du tournois sous forme d'arbre |
+| GUI | 1 | Formulaire de match pour la validation des scores (arbitre) |
+| GUI | 2 | Page de gestion des équipes d'un tournois (arbitre) |
+| GUI | 2 | Page de gestion des membres d'un tournois (arbitre) |
+| GUI | 1 | Création d'une équipe (chef d'équipe) |
+| GUI | 1 | Ajout et suppression de membres d'équipe (chef d'équipe) |
+| GUI | 1 | Visualisation de l'équipe |
+| GUI | 1 |  |
+| WebService | 1 | CRUD Utilisateur (Organisateur, Arbitre, Chef d'équipe, Membre d'équipe) |
+| WebService | 1 | CRUD Matche |
+
+
+
