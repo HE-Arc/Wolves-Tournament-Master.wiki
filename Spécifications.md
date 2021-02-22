@@ -12,10 +12,11 @@
 | GUI | 2 | Page de gestion des membres d'un tournois (arbitre) |
 | GUI | 1 | Création d'une équipe (chef d'équipe) |
 | GUI | 1 | Ajout et suppression de membres d'équipe (chef d'équipe) |
+| GUI | 1 | Inscription de l'équipe a un tournois (chef d'équipe) |
 | GUI | 1 | Visualisation de l'équipe |
-| GUI | 1 |  |
-| WebService | 1 | CRUD Utilisateur (Organisateur, Arbitre, Chef d'équipe, Membre d'équipe) |
-| WebService | 1 | CRUD Matche |
+| GUI | 1 | Page de gestion des invitations d'équipe (membre) |
+| GUI | 1 | Quitter une équipe (membre) |
+| GUI | 2 | Demander l'intégration à une équipe (membre) |
 
 
 
