@@ -1,1 +1,2 @@
-[Planification prévisionnelle](./doc/Planning.pdf)
+/!\ To be updated /!\
+[Planification prévisionnelle](./doc/Plannification-previonnelle.pdf)
