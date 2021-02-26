@@ -2,6 +2,11 @@
 | Tâche | Priorité | Description |
 | ---- | ---- | ---- | 
 | DB | 1 | Créer la structure et initialiser la DB avec des données factices |
+| Webservice | 1 | CRUD d'une personne dans la DB |
+| Webservice | 1 | CRUD équipe de jeu |
+| Webservice | 1 | CRUD match |
+| Webservice | 1 | CRUD tournois de jeu |
+| Compute | 1 | Création de l'arbre de tournois automatiquement |
 | GUI | 1 | Page de connexion au site |
 | GUI | 1 | Formulaire d'inscription |
 | GUI | 1 | Page de création d'un tournois (organisateur) |
