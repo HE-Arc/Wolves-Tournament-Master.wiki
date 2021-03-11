@@ -8,7 +8,6 @@ Il existe plusieurs rôles : organisateur, arbitre, chef d'équipe et membre d'�
 * [Spécifications](./Spécifications)
 * [Conception](./Conception)
 * [Planification](./Planification)
-* [Fonctionnalités à améliorer et bugs connus](./Fonctionnalités-à-améliorer-et-bugs-connus)
 
 ## Git Workflow
 Feature branches
